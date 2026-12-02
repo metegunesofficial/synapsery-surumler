@@ -4,6 +4,20 @@
 
 **[⬇ Download Synapsery / Synapsery'yi indirin](https://github.com/metegunesofficial/synapsery-surumler/releases/latest)**
 
+## Screenshots / Ekran Görüntüleri
+
+### Project management / Proje yönetimi
+
+![Synapsery project and task management board / Synapsery proje ve iş yönetimi panosu](docs/screenshots/proje-yonetimi.webp)
+
+### Calendar / Takvim
+
+![Synapsery calendar with event details / Etkinlik ayrıntılarıyla Synapsery takvimi](docs/screenshots/takvim.png)
+
+### Meetings / Toplantılar
+
+![Synapsery meetings calendar and meeting notes / Synapsery toplantı takvimi ve toplantı notları](docs/screenshots/toplantilar.png)
+
 ## English
 
 This repository distributes the signed installation packages and update information for Synapsery.
